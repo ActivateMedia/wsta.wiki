@@ -1,6 +1,6 @@
 # Back-end Template Override
 
-* com_media/html/medialist/details_doc.php
+* /home/wsta/public_html/administrator/templates/wsta_backend/html/com_media/html/medialist/details_doc.php
 
 Line 28 added:
 
